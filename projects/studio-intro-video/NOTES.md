@@ -39,6 +39,16 @@ Running log for the Crumbs to Code intro video, kept from day one (Puli's standi
 - **Whole video in the logo palette.** Project screens stay true to themselves but sit in palette-coloured frames and backgrounds.
 - **Sources:** portfolio cloned from GitHub (nuthanpuli02/Puli-s-portfolio-) and confirmed rendering in headless Chromium. Vulnerability repo on GitHub is empty and ARTHA isn't on GitHub, so both are being copied from Puli's PC.
 
+### Dec 11, 2026, evening: the build (Brag skill, brag-slim mode)
+
+- **Sources.** The portfolio was cloned from GitHub and recorded live in a phone-sized headless browser, showing the hero, then the about section, then the "My work" thesis card. The thesis is **Argus** (`VulnSentinel/index.html` in nuthanpuli02/agentic-ai-code-vulnerability-detection, which Puli made public briefly). It was captured on its built-in prototype data, and its own fake file names stayed as they were. ARTHA (latest web dashboard, copied from the PC) runs on a mock `/api/state` with clearly fake numbers ($10k demo account, `db: demo`), because the real one reads a trading database. Nothing came from a real account.
+- **Logo.** The 320 px crops in the hub were too small for a 1080-wide video, so the logo was re-cropped at 840 px from the original upload. Crumb targets were sampled on a 10 px grid (about 2,100 crumbs). The settled logo is always the original image, with a feathered round mask so its background never shows as a square. The sparkles are crops of the real image that pop in on their own.
+- **Labels:** Curated portfolios / Dashboards (thesis · Argus) / Web apps (ARTHA v1). The ARTHA count-up was dropped, because the cards are real screenshots and the numbers in them can't animate.
+- **Timing changes from the plan, for the beat grid** (120 BPM, 0.5 s beats): sparkles at 4.75 / 5.0 / 5.25 s, finale drop at 19.5 s, final wordmark at 20.25 s, last hit at 21.5 s.
+- **Music:** an original warm house track synthesised in code (F major: Fmaj7, Dm9, Bbmaj7, C). Everything is on one grid: kick, clap, offbeat bass, chord stabs, risers into 4.0 and 19.5, and chimes in key for the sparkles. **No music credit is needed** because it isn't the bundled Brag track. Mastered to -14 LUFS for Instagram.
+- **Deliverables:** `brag-vertical.mp4` (1080×1920, the main Reels cut), `brag-landscape.mp4` (1920×1080), `logo-sting.mp4` (1080×1080, 4 s), `brag.jpg` poster (also frame 0 of each video), `share-copy.txt`. The videos are in the project files, not in git.
+- **Checks:** each cut has 660 frames and runs 22.0 s. The vertical cut was checked against the Reels safe zones (text between y 250 and 1536, nothing in the right 140 px of the lower half).
+
 ### Open items
 
-Get the vulnerability detection and ARTHA dashboard files from the PC, then build.
+Puli's review of the cuts.
