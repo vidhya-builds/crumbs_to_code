@@ -16,7 +16,6 @@ what it needs from this hub.
 ```
 brand/
   logo/              logo-original.jpg (both variants), logo-light.jpg, logo-dark.jpg
-    svg/             vector versions of the logo
 reference-board/     the design reference board (open index.html in a browser)
   inspo/             Puli's inspiration images used on the board
 skills/
