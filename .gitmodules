@@ -1,0 +1,12 @@
+[submodule "skills/vendor/impeccable"]
+	path = skills/vendor/impeccable
+	url = https://github.com/pbakaus/impeccable.git
+	shallow = true
+[submodule "skills/vendor/taste-skill"]
+	path = skills/vendor/taste-skill
+	url = https://github.com/Leonxlnx/taste-skill.git
+	shallow = true
+[submodule "skills/vendor/brag"]
+	path = skills/vendor/brag
+	url = https://github.com/latent-spaces/brag.git
+	shallow = true
