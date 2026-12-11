@@ -23,6 +23,9 @@ Running log for the Crumbs to Code intro video, kept from day one (Puli's standi
 - **Music:** brag-slim's own warm house bed at ~120 BPM, cuts on beats. If Brag's bundled tracks are used instead, credit "Music: Sascha Ende, ende.app (CC BY 4.0)" on the end card and post.
 - **Skill:** Brag, which on Opus 5.5 runs as brag-slim. Puli's rule: say which skill is used before using it.
 
+- **Showcase three real projects** (Puli's ask): portfolio in scene 3 (tilted laptop, scroll and click), thesis dashboard in scene 4 (code types while crumbs build the real screen), Artha v1 dashboard in scene 5 (its own cards lift out in 3D, numbers count up). Reason: each scene's existing motion fits the project type: a site you browse, a dashboard that gets built, a dashboard full of data cards. Each scene label pairs the project name with a service tag, so the services still read.
+- **Placeholder data rule:** personal or private data in the dashboards is replaced with obvious placeholders. Reason: the video is public, and the people in that data didn't agree to be in it.
+
 ### Open questions (waiting on Puli)
 
-What we do in one sentence, tagline, the three services, 3–5 project screenshots, contact line, vertical cut yes or no.
+What we do in one sentence, tagline, links/repos/screenshots for the three projects plus a service tag for each, contact line, vertical cut yes or no.

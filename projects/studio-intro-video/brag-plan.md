@@ -2,7 +2,7 @@
 
 Status: **draft for Puli's review. Nothing is built yet.**
 Skill: Brag. On Opus 5.5 it runs in its brag-slim mode, which builds the whole video itself.
-Version history: v1 was written by the session on Puli's PC (`Desktop\Crumbs_to_Code\brag-output\brag-plan.md`). v2 (this file) keeps its structure and fixes it for the new name, the raster-only logo and the real brand colours.
+Version history: v1 was written by the session on Puli's PC (`Desktop\Crumbs_to_Code\brag-output\brag-plan.md`). v2 (this file, updated Dec 11 to showcase three real projects) keeps its structure and fixes it for the new name, the raster-only logo and the real brand colours.
 
 ## The idea in one line
 
@@ -71,26 +71,28 @@ Version history: v1 was written by the session on Puli's PC (`Desktop\Crumbs_to_
 - **5.2** Wordmark **Crumbs to Code** types out under the logo ("to" in orange), then the tagline below it. Both hold until 6.8.
 - Logo starts its sleep breathing; the glow follows the music gently.
 
-### 3. Service 1 (7.0 to 9.5)
+### 3. Project 1: Portfolio (7.0 to 9.5)
 
 - **7.0** The logo tucks into the top-left corner. The screen flips plum → cream with a **pixel dissolve** that runs out from the tail side. The corner mark swaps to the light logo.
-- **7.4** Service name drops in letter by letter.
-- **7.6** A real project sits in a tilted floating device; a cursor clicks something in it. Click sound.
+- **7.4** Label drops in letter by letter: the project name plus a small service tag in Space Mono (for example "Portfolio · web design").
+- **7.6** Puli's portfolio sits in a tilted floating laptop. A cursor scrolls it and clicks a project. Click sound.
 
-### 4. Service 2 (9.5 to 12.0)
+### 4. Project 2: Thesis dashboard (9.5 to 12.0)
 
 - **9.5** A `{ }` bracket wipe.
-- **9.8** Code types out on the left (Space Mono, soft key ticks) while crumbs assemble the finished screen on the right. Service name holds at least 1.2 s.
+- **9.8** Code types out on the left (Space Mono, soft key ticks) while crumbs assemble the thesis dashboard on the right, panel by panel, until it is the real screen. Its charts draw in. Label holds at least 1.2 s.
 
-### 5. Service 3 (12.0 to 15.0)
+### 5. Project 3: Artha v1 dashboard (12.0 to 15.0)
 
-- **12.0** Service name in.
-- **12.4** Three project cards fan in, one per beat, with parallax depth. All three hold together to 14.8.
+- **12.0** Label in.
+- **12.4** The Artha dashboard floats in at a slight 3D tilt. Three of its own cards or widgets lift out of it toward the camera, one per beat, with parallax depth, and any number in them counts up. All three hold together to 14.8.
 - **14.8** A sweep shaped like the cat's tail wipes back to plum.
+
+**Real data rule:** anything personal or private in the dashboards (names, emails, accounts, money, research subjects) is swapped for obviously fake placeholder data before it appears.
 
 ### 6. Outro (15.0 to 20.0)
 
-- **15.0** The cards break back into crumbs.
+- **15.0** The three project screens break back into crumbs.
 - **15.5, on a beat:** crumbs rebuild the dark logo at the centre (same snap and crossfade as before, quicker).
 - **16.2** **"Let's build yours."** rises in under the logo, then the contact line in Space Mono.
 - **17.0 to 19.6** Hold on the lockup. One last sparkle twinkle. Only the breathing moves.
@@ -112,7 +114,6 @@ Scene 2 on its own: vortex, snap, sparkles, wordmark, on plum. Optional light ve
 
 1. **What we do**, in one sentence, and for whom.
 2. **Tagline**, six words or fewer. Drafts: "From crumbs of ideas to code." / "Small studio. Thoughtful work." / "Ideas, baked into code."
-3. **The 3 services** to highlight.
-4. **3 to 5 project screenshots or links** you're allowed to show. Without them, Scenes 3 to 5 use illustrated mock screens.
+3. **The three projects** (decided Dec 11): portfolio, thesis dashboard, Artha v1 dashboard. For each: a link, the GitHub repo, or full-size screenshots, plus a 2-4 word service tag (e.g. "web design", "data dashboard").
 5. **Contact line**: website, email or handle.
 6. **Vertical cut** for Reels and Shorts: yes or no.
