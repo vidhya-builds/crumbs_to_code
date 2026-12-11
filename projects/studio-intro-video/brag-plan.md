@@ -71,31 +71,31 @@ Version history: v1 was written by the session on Puli's PC (`Desktop\Crumbs_to_
 - **5.2** Wordmark **Crumbs to Code** types out under the logo ("to" in orange), then the tagline below it. Both hold until 6.8.
 - Logo starts its sleep breathing; the glow follows the music gently.
 
-### 3. Project 1: Portfolio (7.0 to 9.5)
+### 3. Project 1: Portfolio (7.0 to 10.0)
 
 - **7.0** The logo tucks into the top-left corner. The screen flips plum → cream with a **pixel dissolve** that runs out from the tail side. The corner mark swaps to the light logo.
 - **7.4** Label drops in letter by letter: the project name plus a small service tag in Space Mono (for example "Portfolio · web design").
 - **7.6** Puli's portfolio sits in a tilted floating laptop. A cursor scrolls it and clicks a project. Click sound.
 
-### 4. Project 2: Thesis dashboard (9.5 to 12.0)
+### 4. Project 2: Thesis dashboard (10.0 to 13.0)
 
-- **9.5** A `{ }` bracket wipe.
-- **9.8** Code types out on the left (Space Mono, soft key ticks) while crumbs assemble the thesis dashboard on the right, panel by panel, until it is the real screen. Its charts draw in. Label holds at least 1.2 s.
+- **10.0** A `{ }` bracket wipe.
+- **10.3** Code types out on the left (Space Mono, soft key ticks) while crumbs assemble the thesis dashboard on the right, panel by panel, until it is the real screen. Its charts draw in. Label holds at least 1.2 s.
 
-### 5. Project 3: Artha v1 dashboard (12.0 to 15.0)
+### 5. Project 3: ARTHA v1 dashboard (13.0 to 16.0)
 
-- **12.0** Label in.
-- **12.4** The Artha dashboard floats in at a slight 3D tilt. Three of its own cards or widgets lift out of it toward the camera, one per beat, with parallax depth, and any number in them counts up. All three hold together to 14.8.
-- **14.8** A sweep shaped like the cat's tail wipes back to plum.
+- **13.0** Label in.
+- **13.4** The ARTHA dashboard floats in at a slight 3D tilt. Three of its own cards or widgets lift out of it toward the camera, one per beat, with parallax depth, and any number in them counts up. All three hold together to 15.8.
+- **15.8** A sweep shaped like the cat's tail wipes back to plum.
 
 **Real data rule:** anything personal or private in the dashboards (names, emails, accounts, money, research subjects) is swapped for obviously fake placeholder data before it appears.
 
-### 6. Outro (15.0 to 20.0)
+### 6. Outro (16.0 to 20.0)
 
-- **15.0** The three project screens break back into crumbs.
-- **15.5, on a beat:** crumbs rebuild the dark logo at the centre (same snap and crossfade as before, quicker).
-- **16.2** **"Let's build yours."** rises in under the logo, then the contact line in Space Mono.
-- **17.0 to 19.6** Hold on the lockup. One last sparkle twinkle. Only the breathing moves.
+- **16.0** The three project screens break back into crumbs.
+- **16.4, on a beat:** crumbs rebuild the dark logo at the centre (same snap and crossfade as before, quicker).
+- **17.0** **"Let's build yours."** rises in under the logo, then the contact line in Space Mono.
+- **17.6 to 19.6** Hold on the lockup. One last sparkle twinkle. Only the breathing moves.
 - **20.0** Cut to black on the final beat.
 
 Poster frame (thumbnail): the lockup at about 18 s.
@@ -114,6 +114,6 @@ Scene 2 on its own: vortex, snap, sparkles, wordmark, on plum. Optional light ve
 
 1. **What we do**, in one sentence, and for whom.
 2. **Tagline**, six words or fewer. Drafts: "From crumbs of ideas to code." / "Small studio. Thoughtful work." / "Ideas, baked into code."
-3. **The three projects** (decided Dec 11): portfolio, thesis dashboard, Artha v1 dashboard. For each: a link, the GitHub repo, or full-size screenshots, plus a 2-4 word service tag (e.g. "web design", "data dashboard").
+3. **The three projects** (decided Dec 11). Sources found on Puli's PC: thesis = `Desktop\thesis-brand-reputation\HaloDigi\HaloDigi-Dashboard.html` (demo data); ARTHA = `Project Artha\src\dashboard\web` (reads a trading database, needs placeholder data); portfolio = only images in `Desktop\Puli portfolio cloud images`. To confirm: portfolio link or folder, HaloDigi or the older HaloBrand, and whether "v1" means the web dashboard or the older Streamlit one. Plus a 2-4 word service tag for each.
 5. **Contact line**: website, email or handle.
 6. **Vertical cut** for Reels and Shorts: yes or no.

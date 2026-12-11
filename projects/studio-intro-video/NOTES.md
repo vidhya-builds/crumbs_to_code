@@ -26,6 +26,9 @@ Running log for the Crumbs to Code intro video, kept from day one (Puli's standi
 - **Showcase three real projects** (Puli's ask): portfolio in scene 3 (tilted laptop, scroll and click), thesis dashboard in scene 4 (code types while crumbs build the real screen), Artha v1 dashboard in scene 5 (its own cards lift out in 3D, numbers count up). Reason: each scene's existing motion fits the project type: a site you browse, a dashboard that gets built, a dashboard full of data cards. Each scene label pairs the project name with a service tag, so the services still read.
 - **Placeholder data rule:** personal or private data in the dashboards is replaced with obvious placeholders. Reason: the video is public, and the people in that data didn't agree to be in it.
 
+- **Timings synced with the PC plan:** portfolio 7–10 s, thesis 10–13 s, ARTHA 13–16 s, outro 16–20 s. Reason: one plan, not two; three equal 3 s slots give each project the same weight.
+- **Sources found on Puli's PC:** HaloDigi dashboard HTML (runs alone on demo data), ARTHA web dashboard (live trading DB, so placeholders), portfolio images only.
+
 ### Open questions (waiting on Puli)
 
-What we do in one sentence, tagline, links/repos/screenshots for the three projects plus a service tag for each, contact line, vertical cut yes or no.
+What we do in one sentence, tagline, portfolio link or folder, HaloDigi vs HaloBrand, ARTHA web vs Streamlit for "v1", a service tag for each project, contact line, vertical cut yes or no.
