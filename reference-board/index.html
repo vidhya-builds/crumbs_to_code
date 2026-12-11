@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crumbs to Code reference board</title>
+<meta name="claude:search" content="A design reference library for a small freelance studio, organised into animation styles, design styles, an image gallery of saved backgrounds and textures, fonts, website references and free tools and libraries. Each entry shows palette swatches, mood tags and a CSS-drawn sample, and the board can be filtered by tag or searched. It works like a studio mood board or swipe file.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bagel+Fat+One&family=Fredoka:wght@600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday studio tool: a swipe file the team reaches for mid-project
+   IDEA a pinboard of printed specimen cards, each card a small poster of its style
+   PICTURE the samples themselves, drawn in CSS and SVG on every card
+   COLOUR white wall, black ink, one tomato accent for the studio; each card carries its own palette
+   TYPE Inter for the board; each specimen in its closest Google Font
+   LAYOUT modest title + filter bar, then four sections as card grids; one column on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#111111,#f1f1ee);--soft:light-dark(#5c5c5c,#a9a9a4);--line:light-dark(#e4e4e0,#2c2c2a);--card:light-dark(#f6f6f3,#1c1c1b);--acc:#ff4d2e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+header{padding:clamp(24px,4vw,48px) 0 12px}
+.brand{display:flex;align-items:center;gap:clamp(12px,2vw,20px);margin-bottom:8px}
+.logo{flex:none;width:clamp(64px,9vw,96px);aspect-ratio:1;border-radius:22px;overflow:hidden}
+.logo img{width:100%;height:100%;display:block}
+.logo-d{display:none!important}
+:root[data-theme=dark] .logo-l{display:none!important}:root[data-theme=dark] .logo-d{display:block!important}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .logo-l{display:none!important}:root:not([data-theme=light]) .logo-d{display:block!important}}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1 b{color:var(--acc)}
+.lede{color:var(--soft);margin:0;max-width:62ch}
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px 0}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.nav{display:flex;gap:4px;flex-wrap:wrap;margin-right:auto}
+.nav a{text-decoration:none;font-weight:600;font-size:14px;padding:10px 12px;border-radius:8px}
+.nav a:hover{background:var(--card)}
+input[type=search]{font:16px Inter,sans-serif;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:min(260px,100%);min-height:44px}
+input:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;padding:12px 0 0}
+.tag{font:500 13px Inter,sans-serif;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 11px;cursor:pointer;min-height:32px}
+.tag[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+section{padding:36px 0 8px;scroll-margin-top:70px}
+h2{font-size:28px;line-height:1.1;letter-spacing:-.02em;margin:0 0 4px}
+.sub{color:var(--soft);margin:0 0 18px;font-size:15px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr))}
+.grid.wide{grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr))}
+.card{background:var(--card);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card[hidden]{display:none}
+.art{height:170px;position:relative;overflow:hidden}
+.shot{display:block;aspect-ratio:9/14;overflow:hidden;background:#000}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.art svg{display:block;width:100%;height:100%}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.body h3{margin:0;font-size:18px;line-height:1.2}
+.body p{margin:0;font-size:15px;color:var(--soft)}
+.sw{display:flex;gap:4px}
+.sw i{flex:1;height:22px;border-radius:4px;position:relative}
+.sw i:hover::after{content:attr(title);position:absolute;bottom:26px;left:0;font:12px Inter;background:var(--ink);color:var(--bg);padding:2px 6px;border-radius:4px;white-space:nowrap}
+.mood{display:flex;flex-wrap:wrap;gap:4px;margin-top:auto;padding-top:4px}
+.mood span{font-size:13px;background:var(--bg);border-radius:999px;padding:2px 9px}
+.guess{font-size:13px;color:var(--soft);font-style:italic}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:6px;padding:6px}
+.tile{height:190px;border-radius:8px;overflow:hidden;position:relative;display:grid;place-items:center}
+.tile svg{position:absolute;inset:0;width:100%;height:100%}
+.puff{font:400 56px/1 'Bagel Fat One',system-ui;position:relative;filter:drop-shadow(0 6px 6px rgba(0,0,0,.35))}
+.puff span{background:radial-gradient(circle at 30% 25%,#fff 0 6%,transparent 22%),var(--c);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:1px rgba(0,0,0,.08)}
+.spec{height:230px;position:relative;overflow:hidden;display:grid;place-items:center}
+.spec svg{position:absolute;inset:0;width:100%;height:100%}
+.spec .word{position:relative;line-height:1;text-align:center}
+.src{font-size:14px}
+.src a{font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:13px;color:var(--soft);font-weight:500;padding:8px 10px;border-bottom:1px solid var(--line)}
+td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n{color:var(--soft);width:2em}
+td a{font-weight:600;overflow-wrap:anywhere}
+.st{font-size:13px;white-space:nowrap;border-radius:999px;padding:2px 9px}
+.ok{background:#d6f5dc;color:#0d5b20}.given{background:#fff1c7;color:#6b4c00}.no{background:#ffd9d2;color:#8a1d08}
+footer{padding:36px 0 56px;color:var(--soft);font-size:14px}
+.empty{color:var(--soft);display:none}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0}.stack td.n{display:none}.bar{position:static}}
+@media(prefers-reduced-motion:no-preference){.card{transition:transform .2s}.card:hover{transform:translateY(-3px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="brand"><span class="logo"><img class="logo-l" src="logo-light.jpg" alt="Crumbs to Code logo: a sleeping cat curled into a circle, its tail breaking into pixels"><img class="logo-d" src="logo-dark.jpg" alt="Crumbs to Code logo: a sleeping cat curled into a circle, its tail breaking into pixels"></span><h1>Crumbs to Code <b>reference board</b></h1></div>
+<p class="lede">The studio's swipe file: animation styles, design styles, fonts and website references in one place. Filter by mood, or search any name.</p>
+</header>
+</div>
+<div class="bar"><div class="wrap">
+<nav class="nav"><a href="#animation">Animation</a><a href="#design">Design</a><a href="#inspo">Inspo</a><a href="#fonts">Fonts</a><a href="#sites">Websites</a><a href="#tools">Tools</a></nav>
+<input type="search" id="q" placeholder="Search the board" aria-label="Search the board">
+</div><div class="wrap"><div class="tags" id="tags"></div></div></div>
+
+<main class="wrap">
+<section id="animation">
+<h2>Animation styles</h2>
+<p class="sub">Ten looks for motion work. Descriptions and palettes are my first read of each name, so correct anything that misses what you had in mind.</p>
+<div class="grid" id="anim"></div>
+<p class="empty" id="e-anim">No animation styles match this filter.</p>
+</section>
+
+<section id="design">
+<h2>Design styles</h2>
+<p class="sub">Your three print and poster directions, with samples drawn in code rather than copied images.</p>
+<div class="grid wide" id="des"></div>
+<p class="empty" id="e-des">No design styles match this filter.</p>
+</section>
+
+<section id="inspo">
+<h2>Inspo gallery</h2>
+<p class="sub">Backgrounds and textures you saved. The names, palettes and tags are mine, picked by eye. Tap an image to open it full size.</p>
+<div class="grid" id="gal" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr))"></div>
+<p class="empty" id="e-gal">No images match this filter.</p>
+</section>
+
+<section id="fonts">
+<h2>Fonts</h2>
+<p class="sub">Headlines are set in the closest free Google Font. Buy or activate the real face from the source linked under each one.</p>
+<div class="grid wide" id="fon"></div>
+<p class="empty" id="e-fon">No fonts match this filter.</p>
+</section>
+
+<section id="sites">
+<h2>Website references</h2>
+<p class="sub">Dashboard and site references. <span class="st ok">Found</span> means I located the page. <span class="st given">As given</span> is the link you supplied, not checked. <span class="st no">Not found</span> means I couldn't confirm a page, so the link is a best guess.</p>
+<div class="scroll"><table class="stack"><thead><tr><th></th><th>Reference</th><th>Link</th><th>Why it's here</th><th>Status</th></tr></thead><tbody id="web"></tbody></table></div>
+<p class="empty" id="e-web">No websites match this search.</p>
+</section>
+
+<section id="tools">
+<h2>Tools and libraries</h2>
+<p class="sub">Free inspiration and build tools, checked December 2026. <span class="st ok">Open source</span> is free to use in client work. <span class="st given">Free + paid</span> has a free core with paid extras. <span class="st no">Free tier</span> is limited or needs an account.</p>
+<div class="scroll"><table class="stack"><thead><tr><th></th><th>Tool</th><th>Link</th><th>Good for</th><th>Access</th></tr></thead><tbody id="tool"></tbody></table></div>
+<p class="empty" id="e-tool">No tools match this search.</p>
+<p class="sub" style="margin-top:18px">Left out: Animmaster Lib (animmasterlib.dev), a paid pack of 300 animated components from $3, sent as a Google Drive folder with no stated licence.</p>
+</section>
+</main>
+<div class="wrap"><footer>Samples are drawn with CSS and SVG, with no copied artwork. Font fallbacks: Fredoka, Anton, Playfair Display and Bagel Fat One from Google Fonts.</footer></div>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const sw=p=>`<div class="sw">${p.map(c=>`<i style="background:${c}" title="${c}"></i>`).join('')}</div>`;
+const mood=m=>`<div class="mood">${m.map(t=>`<span>${esc(t)}</span>`).join('')}</div>`;
+
+const anim=[
+ {n:'Gouache previs',d:'Opaque, matte paint used to block out shots fast: flat light shapes, soft brush edges, storyboard energy.',p:['#2f4858','#c8674a','#e9d3a8','#7b8c5b','#f6efe3'],m:['painterly','matte','cinematic'],k:'brush'},
+ {n:'Fantasy anime',d:'Lush cel-shaded worlds with luminous skies, big clouds and glowing light on detailed backgrounds.',p:['#3a6fd8','#9fd3f0','#fbeaa8','#5fae4c','#1f2350'],m:['luminous','epic','lush'],k:'sky'},
+ {n:'Editorial caricature',d:'Newspaper-style ink caricature: exaggerated heads, confident linework, one or two flat spot colours.',p:['#151515','#f3f0e8','#e0402f','#f4c142'],m:['witty','inky','graphic'],k:'ink'},
+ {n:'Steppe modernism',d:'Mid-century modernist animation of the Central Asian steppe: big horizons, felt-ornament geometry, ochre and turquoise.',p:['#d9a441','#2a9d8f','#b5452b','#f1e3c6','#1f2b3a'],m:['geometric','mid-century','folk'],k:'steppe'},
+ {n:'Psychedelic watercolor',d:'Bleeding, saturated washes that melt into each other; colour does the storytelling.',p:['#ff5fa2','#ffb347','#7b5cff','#3ad6c5','#fff35c'],m:['trippy','fluid','saturated'],k:'wash'},
+ {n:'Cartoon modern',d:'1950s limited animation: angular characters, flat colour fields, offset colour and line, sparse backgrounds.',p:['#e8574b','#f2c14e','#2f9c95','#f6efe2','#222222'],m:['mid-century','flat','playful'],k:'modern'},
+ {n:'European grotesque',d:'Eastern and Central European auteur style: cut-out and stop-motion textures, absurd distorted figures, dark humour.',p:['#2e2a24','#8c3b2e','#c9b48a','#5f6b4f','#e8dcc2'],m:['eerie','absurd','textured'],k:'grot'},
+ {n:'Geometric gouache',d:'Hand-painted shapes built from circles, triangles and arcs, matte and slightly uneven at the edges.',p:['#e4572e','#29335c','#f3a712','#a8c686','#efe6dd'],m:['geometric','matte','bold'],k:'geo'},
+ {n:'Grainy silhouette',d:'Backlit figures in solid black against glowing gradient skies, finished with heavy film grain.',p:['#1b1b2f','#e43f5a','#f6a35c','#fdd9a0'],m:['moody','cinematic','textured'],k:'sil'},
+ {n:'Textile collage',d:'Fabric scraps, stitching and pattern swatches layered into scenes; tactile and handmade.',p:['#b23a48','#3c6e71','#f4d35e','#e9d8c4','#6d597a'],m:['handmade','tactile','folk'],k:'tex'}
+];
+
+const grain=`<filter id="gr"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0"/></filter>`;
+function scene(a,i){
+ const [c0,c1,c2,c3,c4]=a.p, id='a'+i;
+ const svg=b=>`<svg viewBox="0 0 300 170" preserveAspectRatio="xMidYMid slice"><defs>${grain}</defs>${b}</svg>`;
+ switch(a.k){
+ case 'brush':return svg(`<rect width="300" height="170" fill="${c4}"/><path d="M0 110 Q80 60 160 100 T300 90V170H0Z" fill="${c3}"/><path d="M0 135 Q120 100 300 130V170H0Z" fill="${c0}"/><circle cx="220" cy="50" r="22" fill="${c1}" opacity=".9"/><rect x="40" y="70" width="14" height="50" rx="7" fill="${c0}"/><rect width="300" height="170" filter="url(#gr)" opacity=".35"/>`);
+ case 'sky':return svg(`<defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c0}"/><stop offset="1" stop-color="${c1}"/></linearGradient></defs><rect width="300" height="170" fill="url(#${id})"/><g fill="#fff"><circle cx="90" cy="70" r="30"/><circle cx="125" cy="58" r="36"/><circle cx="165" cy="72" r="28"/><rect x="70" y="70" width="120" height="30"/></g><circle cx="240" cy="40" r="14" fill="${c2}"/><path d="M0 150 Q60 115 130 140 T300 128V170H0Z" fill="${c3}"/><path d="M0 162 Q150 140 300 160V170H0Z" fill="${c4}"/>`);
+ case 'ink':return svg(`<rect width="300" height="170" fill="${c1}"/><circle cx="150" cy="82" r="58" fill="${c3}"/><ellipse cx="150" cy="92" rx="40" ry="54" fill="${c1}" stroke="${c0}" stroke-width="3"/><circle cx="135" cy="80" r="5" fill="${c0}"/><circle cx="168" cy="78" r="7" fill="${c0}"/><path d="M150 82 q16 26 -4 28" fill="none" stroke="${c0}" stroke-width="3"/><path d="M132 122 q18 10 36 0" fill="none" stroke="${c2}" stroke-width="5" stroke-linecap="round"/><path d="M112 54 q38 -40 76 0" fill="${c0}"/>`);
+ case 'steppe':return svg(`<rect width="300" height="170" fill="${c3}"/><circle cx="150" cy="100" r="44" fill="${c0}"/><rect y="100" width="300" height="70" fill="${c1}"/><g fill="${c2}">${[0,1,2,3,4,5,6,7].map(j=>`<path d="M${j*40} 150 l20 -16 l20 16 l-20 16z"/>`).join('')}</g><path d="M60 100 l18 -26 l18 26z" fill="${c4}"/><path d="M200 100 q20 -40 40 0" fill="${c4}"/>`);
+ case 'wash':return svg(`<defs><filter id="${id}"><feGaussianBlur stdDeviation="14"/></filter></defs><rect width="300" height="170" fill="${c4}"/><g filter="url(#${id})" style="mix-blend-mode:multiply"><circle cx="70" cy="70" r="60" fill="${c0}"/><circle cx="170" cy="60" r="55" fill="${c2}"/><circle cx="240" cy="120" r="60" fill="${c3}"/><circle cx="120" cy="140" r="50" fill="${c1}"/></g>`);
+ case 'modern':return svg(`<rect width="300" height="170" fill="${c3}"/><rect x="0" y="118" width="300" height="52" fill="${c2}"/><path d="M110 118 L140 40 L170 118Z" fill="${c0}"/><path d="M180 118 L200 70 L230 118Z" fill="${c1}"/><g stroke="${c4}" stroke-width="2.5" fill="none"><path d="M106 116 L138 44 L172 116"/><path d="M60 40 h40 M70 30 v20"/><circle cx="250" cy="45" r="16"/></g><circle cx="246" cy="48" r="16" fill="${c1}" opacity=".9"/>`);
+ case 'grot':return svg(`<rect width="300" height="170" fill="${c4}"/><rect width="300" height="170" filter="url(#gr)" opacity=".5"/><path d="M0 130 H300 V170 H0Z" fill="${c3}"/><ellipse cx="150" cy="70" rx="34" ry="44" fill="${c2}" stroke="${c0}" stroke-width="2"/><circle cx="138" cy="62" r="9" fill="${c4}" stroke="${c0}" stroke-width="2"/><circle cx="138" cy="63" r="3" fill="${c0}"/><circle cx="164" cy="66" r="5" fill="${c0}"/><path d="M134 92 q16 8 32 -4" stroke="${c1}" stroke-width="4" fill="none"/><path d="M130 112 L120 150 M170 112 L182 152" stroke="${c0}" stroke-width="4"/>`);
+ case 'geo':return svg(`<rect width="300" height="170" fill="${c4}"/><circle cx="90" cy="80" r="50" fill="${c0}"/><path d="M140 150 L200 30 L260 150Z" fill="${c1}"/><path d="M30 150 A60 60 0 0 1 150 150Z" fill="${c2}"/><rect x="210" y="100" width="60" height="50" fill="${c3}"/><rect width="300" height="170" filter="url(#gr)" opacity=".22"/>`);
+ case 'sil':return svg(`<defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset=".6" stop-color="${c2}"/><stop offset="1" stop-color="${c3}"/></linearGradient></defs><rect width="300" height="170" fill="url(#${id})"/><circle cx="200" cy="118" r="34" fill="${c3}"/><path d="M0 138 Q150 120 300 140V170H0Z" fill="${c0}"/><g fill="${c0}"><circle cx="96" cy="84" r="9"/><path d="M88 94 h16 l4 32 h-8 l-2 16 h-4 l-2 -16 h-8z"/><circle cx="122" cy="92" r="7"/><path d="M116 100 h12 l3 26 h-18z"/></g><rect width="300" height="170" filter="url(#gr)" opacity=".55"/>`);
+ case 'tex':return svg(`<defs><pattern id="${id}" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="${c0}"/><circle cx="6" cy="6" r="2.4" fill="${c3}"/></pattern><pattern id="${id}b" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="${c1}"/><rect width="5" height="10" fill="${c4}"/></pattern></defs><rect width="300" height="170" fill="${c3}"/><path d="M0 100 Q70 70 150 104 T300 92V170H0Z" fill="url(#${id}b)"/><path d="M0 100 Q70 70 150 104 T300 92" fill="none" stroke="${c2}" stroke-width="2" stroke-dasharray="6 5"/><circle cx="90" cy="54" r="30" fill="url(#${id})"/><circle cx="90" cy="54" r="30" fill="none" stroke="${c2}" stroke-width="2" stroke-dasharray="5 4"/><rect x="190" y="30" width="60" height="44" rx="4" fill="${c2}" transform="rotate(-8 220 52)"/>`);
+ }
+}
+
+const des=[
+ {n:'Inflatable type',d:'Glossy 3D balloon lettering with soft highlights and shadows. Bright yellow, pink and blue letters on black, white and grey grounds.',p:['#ffd60a','#ff4fa3','#2f6bff','#111111','#f4f4f4','#bdbdbd'],m:['playful','bold','pop','tactile','high-contrast'],
+  ex:'Yellow inflatable lettering on a grey billboard poster; pink inflatable LOVE over a black-and-white serif LOVE; blue inflatable lettering on a black poster.',
+  t:[`<div class="tile" style="background:linear-gradient(#d9d9d9,#f6f6f6)"><div class="puff" style="--c:#ffd60a"><span>Hey!</span></div></div>`,
+     `<div class="tile" style="background:#fff"><div style="position:absolute;font:700 64px/1 'Playfair Display',serif;color:#111">LOVE</div><div class="puff" style="--c:#ff4fa3;transform:rotate(-6deg)"><span>LOVE</span></div></div>`,
+     `<div class="tile" style="background:#111"><div class="puff" style="--c:#2f6bff"><span>Pop</span></div></div>`]},
+ {n:'Botanical cyanotype',d:'Deep-blue botanical prints on pale blue and white paper, in a cyanotype or blueprint photographic style. Navy, cyan-blue and off-white only, with fine leaf and stem detail.',p:['#123a7a','#2c6fb5','#e9f0f5','#f7f6f1'],m:['calm','archival','natural','vintage'],
+  ex:'A dark-blue stem with blue flowers; a blue feather or leaf-like vertical print; a blue poppy print.',
+  t:[`<div class="tile" style="background:#eef3f7"><svg viewBox="0 0 150 190"><path d="M75 185 V60" stroke="#123a7a" stroke-width="2.5"/>${[[75,52],[60,70],[92,74],[70,92],[86,102]].map(([x,y])=>`<g fill="#2c6fb5">${[0,72,144,216,288].map(r=>`<ellipse cx="${x}" cy="${y-7}" rx="3.5" ry="7" transform="rotate(${r} ${x} ${y})"/>`).join('')}<circle cx="${x}" cy="${y}" r="2.5" fill="#123a7a"/></g>`).join('')}<path d="M75 140 q-26 -6 -34 -24 q22 2 34 18 M75 120 q26 -4 34 -22 q-22 0 -34 16" fill="#123a7a"/></svg></div>`,
+     `<div class="tile" style="background:#f7f6f1"><svg viewBox="0 0 150 190"><path d="M75 180 V20" stroke="#123a7a" stroke-width="2"/>${Array.from({length:22},(_,j)=>{const y=28+j*6.6,w=10+Math.sin(j/21*Math.PI)*34;return`<path d="M75 ${y} q${-w/2} -4 ${-w} -10 M75 ${y} q${w/2} -4 ${w} -10" stroke="#123a7a" stroke-width="1.4" fill="none"/>`}).join('')}</svg></div>`,
+     `<div class="tile" style="background:#e3edf4"><svg viewBox="0 0 150 190"><path d="M75 185 q-6 -60 0 -100" stroke="#123a7a" stroke-width="3" fill="none"/>${[0,90,180,270].map(r=>`<path d="M75 70 q-36 -26 -4 -50 q30 10 4 50" fill="#2c6fb5" opacity=".85" transform="rotate(${r} 75 62)"/>`).join('')}<circle cx="75" cy="62" r="9" fill="#123a7a"/><path d="M75 150 q-30 -10 -36 -34 M75 130 q28 -6 34 -26" stroke="#123a7a" stroke-width="2" fill="none"/></svg></div>`]},
+ {n:'Op art',d:'High-contrast optical-illusion posters built to look as if they move.',p:['#111111','#ffffff','#ff6a1a','#e42b2b','#ff9ac1','#c9b6f2','#2a55d6'],m:['bold','disorienting','energetic','graphic'],
+  ex:'Dark poster with orange-red concentric wavy arches; lavender-pink poster with orange-red wavy stripes; white poster with TRUTH in huge stretched black letters; blue-and-orange stripes; blue-and-white swirl.',
+  t:[`<div class="tile" style="background:repeating-radial-gradient(circle at 50% 110%,#ff6a1a 0 9px,#111 9px 18px,#e42b2b 18px 27px,#111 27px 36px)"></div>`,
+     `<div class="tile" style="background:#c9b6f2"><svg viewBox="0 0 150 190" preserveAspectRatio="none">${Array.from({length:9},(_,j)=>`<path d="M${8+j*17} 0 ${Array.from({length:10},(_,k)=>`q${k%2?-10:10} 10 0 ${19}`).join(' ')}" stroke="${j%2?'#e42b2b':'#ff6a1a'}" stroke-width="7" fill="none"/>`).join('')}</svg></div>`,
+     `<div class="tile" style="background:#fff"><div style="font:400 48px/1 Anton,'Arial Narrow',sans-serif;color:#111;transform:scaleY(2.6);letter-spacing:-.02em">TRUTH</div></div>`,
+     `<div class="tile" style="background:repeating-linear-gradient(90deg,#2a55d6 0 10px,#ff6a1a 10px 20px)"></div>`,
+     `<div class="tile" style="background:repeating-radial-gradient(circle at 35% 40%,#2a55d6 0 7px,#fff 7px 14px),#fff"><div style="position:absolute;inset:0;background:repeating-radial-gradient(circle at 70% 70%,#2a55d6 0 7px,#fff 7px 14px);mix-blend-mode:difference;opacity:.9"></div></div>`]}
+];
+
+const fon=[
+ {n:'RL-Aqva',d:'Heavy, rounded, soft geometric sans with a wavy, liquid feel.',fb:'Fredoka 700',m:['soft','rounded','liquid'],src:['Adobe Fonts','https://fonts.adobe.com/fonts/rl-aqva'],
+  ex:'JAPAN, with katakana worked into the letters, over orange-red duotone Mt Fuji and village images.',
+  h:`<div class="spec" style="background:#ff5a2a"><svg viewBox="0 0 520 230" preserveAspectRatio="xMidYMax slice"><path d="M140 230 L260 70 L380 230Z" fill="#c8261b"/><path d="M228 112 L260 70 L292 112 q-16 10 -32 0 q-16 10 -32 0Z" fill="#ffd1b8"/><g fill="#a01a12">${[30,70,410,450,480].map(x=>`<path d="M${x} 230 v-30 l18 -14 l18 14 v30z"/>`).join('')}</g></svg><div class="word" style="font:700 clamp(64px,11vw,96px)/1 Fredoka,system-ui;color:#fff4ec;letter-spacing:-.02em">JAPAN<div style="font-size:.3em;font-weight:600;color:#ffd1b8;letter-spacing:.3em">ジャパン</div></div></div>`},
+ {n:'Robson',d:'Bold, condensed, all-caps grotesque sans.',fb:'Anton',m:['condensed','loud','graphic'],src:['MyFonts (Typeunion)','https://www.myfonts.com/collections/robson-font-typeunion'],
+  ex:'SAKURA, with pink cherry-blossom branches on a black-and-white wavy background.',
+  h:`<div class="spec" style="background:#fff"><svg viewBox="0 0 520 230" preserveAspectRatio="none">${Array.from({length:12},(_,j)=>`<path d="M0 ${j*20+10} q65 -14 130 0 t130 0 t130 0 t130 0" stroke="#111" stroke-width="9" fill="none"/>`).join('')}<path d="M0 40 q120 10 200 60 q40 30 90 30" stroke="#3a2420" stroke-width="5" fill="none"/>${[[60,46],[110,56],[160,78],[210,104],[260,124],[300,128],[140,40]].map(([x,y])=>`<g fill="#ff9ac1">${[0,72,144,216,288].map(r=>`<ellipse cx="${x}" cy="${y-8}" rx="6" ry="9" transform="rotate(${r} ${x} ${y})"/>`).join('')}<circle cx="${x}" cy="${y}" r="3" fill="#e23e7a"/></g>`).join('')}</svg><div class="word" style="font:400 clamp(70px,13vw,120px)/1 Anton,'Arial Narrow',sans-serif;color:#ff4f93;-webkit-text-stroke:2px #111">SAKURA</div></div>`},
+ {n:'Agiven Vintage',d:'Elegant high-contrast serif with vintage, old-style character.',fb:'Playfair Display 700',m:['elegant','vintage','editorial'],src:['befonts listing','https://befonts.com/agiven-vintage-font.html'],
+  ex:'HYDRANGEA, with blue and purple hydrangea photos.',
+  h:`<div class="spec" style="background:linear-gradient(135deg,#3b4fb8,#7a5bc9)"><svg viewBox="0 0 520 230" preserveAspectRatio="xMidYMid slice">${Array.from({length:70},(_,j)=>{let s=(j+1)*16807%2147483647;const x=s%520;s=s*16807%2147483647;const y=s%230;s=s*16807%2147483647;return`<circle cx="${x}" cy="${y}" r="${6+s%10}" fill="${['#9bb6ff','#c3a6ff','#6f8cf0','#e2d6ff'][j%4]}" opacity=".45"/>`}).join('')}</svg><div class="word" style="font:700 clamp(40px,7.4vw,66px)/1 'Playfair Display',Georgia,serif;color:#fff;letter-spacing:.02em">HYDRANGEA</div></div>`},
+ {n:'Duckie',d:'Rounded, bubbly, balloon-like lettering.',fb:'Bagel Fat One',m:['bubbly','sweet','playful'],src:['MyFonts (Schizotype)','https://www.myfonts.com/collections/duckie-font-schizotype'],
+  ex:'Pink, in pink, with pink peonies on a green-and-white checkerboard.',
+  h:`<div class="spec" style="background:repeating-conic-gradient(#5fa86a 0 25%,#fff 0 50%) 0 0/46px 46px"><svg viewBox="0 0 520 230" preserveAspectRatio="xMidYMid slice">${[[60,50],[470,60],[440,190],[80,190]].map(([x,y])=>[34,24,14].map((r,k)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${['#f7a6c4','#f07aa6','#d94b86'][k]}"/>`).join('')).join('')}</svg><div class="word" style="font:400 clamp(72px,14vw,124px)/1 'Bagel Fat One',system-ui;color:#ff5fa2;filter:drop-shadow(0 5px 0 #b32968)">Pink</div></div>`}
+];
+
+const web=[
+ {n:'patch',by:'alex',u:'https://x.com/aliszu',w:'Dashboard concept shared on X.',s:'given'},
+ {n:'ASO Runway concept',by:'Danny Walter',u:'https://x.com/AjeboDanny',w:'App Store optimisation dashboard concept.',s:'given'},
+ {n:'era.world',by:'shared by Krithi Nalla',u:'https://era.world',w:'Shared via x.com/KrithiNalla.',s:'given',alt:['Krithi on X','https://x.com/KrithiNalla']},
+ {n:'Heliotrope template',by:'Scrolltide',u:'https://scrolltide.co',w:'Scroll-driven site template. Scrolltide exists; I could not find the Heliotrope page itself.',s:'no'},
+ {n:'Artistic Parallax Slider',by:'Slider Revolution',u:'https://www.sliderrevolution.com/tag/parallax/',w:'Layered parallax hero slider. The template exists in their library; link goes to their parallax templates.',s:'no'},
+ {n:'Premotio',by:'',u:'https://www.awwwards.com/sites/premotio',w:'Featured site on Awwwards.',s:'ok'},
+ {n:'Emblematica',by:'design studio',u:'https://www.awwwards.com/emblematica/',w:'Studio profile; more work on Dribbble.',s:'ok',alt:['Dribbble','https://dribbble.com/emblematica']},
+ {n:'Agrumea Farm',by:'',u:'https://www.awwwards.com/sites/agrumea-farm',w:'Citrus farm site featured on Awwwards.',s:'ok'},
+ {n:'Casa Momo',by:'',u:'https://casamomo.at',w:'Site reference.',s:'given'},
+ {n:'Santal Architecture',by:'',u:'https://santalarch.com',w:'Architecture studio site.',s:'given'},
+ {n:'100 Years Without Monet',by:'',u:'https://100yearswithoutmonet.com',w:'Art and culture site.',s:'given'},
+ {n:'ThreeUI',by:'Meng To',u:'https://threeui.com',w:'Open-source library of 160+ Three.js 3D UI components. Also listed under Tools.',s:'ok'},
+ {n:'Details.so',by:'',u:'https://details.so',w:'Curated close-ups of great web design details from live sites, updated weekly.',s:'ok'}
+];
+const gal=[
+ {n:'Molten gradient',d:'Cream-hot light melting through amber into black, with soft fluid edges.',p:['#fff6d6','#ff8a1a','#c42a0a','#3a0503','#050000'],m:['glow','fluid','warm','moody']},
+ {n:'Shard burst',d:'Glowing orange-red glass shards exploding out from a small centred wordmark.',p:['#ff3d00','#ffb000','#d9ff3a','#ffffff','#000000'],m:['energetic','3D','high-contrast','glow']},
+ {n:'Green grid',d:'Grainy green paper with dappled light falling across a fine graph grid.',p:['#0e5e1a','#1f7d22','#7ccf3a','#a8e06a'],m:['grainy','natural','calm']},
+ {n:'Prism crystal',d:'Faceted glass catching violet and blue light, with rainbow dispersion on the edges.',p:['#2a0a6e','#6a1bd6','#2f5bff','#ff3d2e','#ffd34a'],m:['luminous','3D','bold']},
+ {n:'Neon rings',d:'Lime and electric-blue arcs glowing on black, like a lens or eclipse.',p:['#000000','#1f8a3a','#b8ff3a','#1aa6ff','#7a6bff'],m:['glow','futuristic','moody']},
+ {n:'Reeded glass',d:'Orange and white streaks seen through textured glass.',p:['#ff4a00','#ff9a1a','#ffc24a','#e8e2da'],m:['warm','textured','fluid']},
+ {n:'Green hills',d:'Bright rolling meadow under a clear blue sky with soft clouds.',p:['#6ec4f0','#bfe6fb','#7cc93a','#4b9a20','#ffffff'],m:['calm','natural','playful']},
+ {n:'Grass fur',d:'Close-up of soft, fur-like grass waves in deep and lime greens.',p:['#1d4a07','#4b9a12','#9ee03a'],m:['tactile','natural','textured']}
+];
+document.getElementById('gal').innerHTML=gal.map((g,i)=>`<article class="card" data-tags="${g.m.join('|')}" data-q="${esc((g.n+' '+g.d).toLowerCase())}"><a class="shot" href="inspo/inspo-${i+1}.jpg" target="_blank" rel="noopener"><img src="inspo/inspo-${i+1}.jpg" alt="${esc(g.n+': '+g.d)}" loading="lazy"></a><div class="body"><h3>${esc(g.n)}</h3><p>${esc(g.d)}</p>${sw(g.p)}${mood(g.m)}</div></article>`).join('');
+const SL={ok:'Found',given:'As given',no:'Not found'};
+const tools=[
+ {g:'Motion',n:'Anime.js',u:'https://animejs.com',w:'Lightweight JavaScript animation engine for timelines, staggers, SVG morphing and scroll-linked motion.',a:'ok'},
+ {g:'Motion',n:'Motion',u:'https://motion.dev',w:'Animation library for React, JavaScript and Vue, with gestures, layout and scroll animations and a big examples gallery.',a:'given',x:'Core is MIT. Motion+ premium examples and components are a one-off payment.'},
+ {g:'Motion',n:'Lenis',u:'https://lenis.dev',w:'Smooth scrolling that keeps native scroll behaviour; the usual base for scroll-driven sites.',a:'ok'},
+ {g:'Components',n:'Aceternity UI',u:'https://ui.aceternity.com',w:'Copy-paste React and Tailwind components with flashy motion effects: spotlights, beams, 3D cards and hero sections.',a:'given',x:'Many free components. Pro templates and blocks are paid.'},
+ {g:'Components',n:'Kokonut UI',u:'https://kokonutui.com',w:'Open-source React, Tailwind and Motion components, installable with the shadcn CLI.',a:'given',x:'Free components are MIT. A Pro tier adds more.'},
+ {g:'Components',n:'Bklit UI',u:'https://bklit.com',w:'Chart components for dashboards (area, bar, line, pie and 20+ more), installable with the shadcn CLI.',a:'ok'},
+ {g:'Components',n:'ThreeUI',u:'https://threeui.com',w:'Three.js and WebGL components, backgrounds, hero sections and text effects, by Meng To.',a:'given',x:'Open-source components free. Pro is $199 a year or $299 lifetime.'},
+ {g:'Components',n:'Originkit',u:'https://www.originkit.dev',w:'Animated component library for Framer and React, with live previews and copyable code.',a:'ok',x:'Listed as free.'},
+ {g:'Visual effects',n:'ShaderGradient',u:'https://shadergradient.co',w:'Moving 3D gradient backgrounds you can tune and drop into Framer, Figma or React.',a:'ok'},
+ {g:'Visual effects',n:'Unicorn Studio',u:'https://www.unicorn.studio',w:'No-code WebGL effects editor: 90+ shader effects, scenes and interactive backgrounds.',a:'no',x:'Free plan is non-commercial with watermark and 8 publishes. Client work needs Legend ($20 a month).'},
+ {g:'Style reference',n:'Refero Styles',u:'https://styles.refero.design',w:'2,000+ design systems pulled from real product sites (colours, type, spacing, components), with DESIGN.md files for AI tools.',a:'no',x:'In beta. Style pages open publicly; full use seems to need a Refero account or trial.'},
+ {g:'Style reference',n:'MotionSites',u:'https://motionsites.ai',w:'Gallery of 1,000+ animated landing-page designs, each with a prompt to rebuild it in AI builders such as Lovable, Bolt or Claude.',a:'no',x:'Previews are free to browse. A free account opens 3 prompts. The full library is paid, from $49 for a 2-prompt pack.'},
+ {g:'Style reference',n:'DesignPrompts',u:'https://designprompts.dev',w:'Pick a landing-page template and visual look, preview it, then copy a ready prompt for a coding agent.',a:'given',x:'Free with no sign-up. Pro adds React blocks and full design systems.'},
+ {g:'AI agent',n:'Manus',u:'https://manus.im',w:'General AI agent that can research, build and publish sites from a prompt; handy for quick prototypes.',a:'no',x:'Free plan with limited monthly credits. Needs an account.'}
+];
+const AL={ok:'Open source',given:'Free + paid',no:'Free tier'};
+
+document.getElementById('anim').innerHTML=anim.map((a,i)=>`<article class="card" data-tags="${a.m.join('|')}" data-q="${esc((a.n+' '+a.d).toLowerCase())}"><div class="art">${scene(a,i)}</div><div class="body"><h3>${i+1}. ${esc(a.n)}</h3><p>${esc(a.d)}</p>${sw(a.p)}${mood(a.m)}</div></article>`).join('');
+document.getElementById('des').innerHTML=des.map((a,i)=>`<article class="card" data-tags="${a.m.join('|')}" data-q="${esc((a.n+' '+a.d+' '+a.ex).toLowerCase())}"><div class="tiles">${a.t.join('')}</div><div class="body"><h3>${esc(a.n)}</h3><p>${esc(a.d)}</p><p><b style="color:var(--ink);font-weight:600">Examples:</b> ${esc(a.ex)}</p>${sw(a.p)}${mood(a.m)}</div></article>`).join('');
+document.getElementById('fon').innerHTML=fon.map(f=>`<article class="card" data-tags="${f.m.join('|')}" data-q="${esc((f.n+' '+f.d+' '+f.ex).toLowerCase())}">${f.h}<div class="body"><h3>${esc(f.n)}</h3><p>${esc(f.d)} ${esc(f.ex)}</p><p class="src">Get it: <a href="${f.src[1]}" target="_blank" rel="noopener">${esc(f.src[0])}</a> · Sample set in ${esc(f.fb)}</p>${mood(f.m)}</div></article>`).join('');
+document.getElementById('web').innerHTML=web.map((w,i)=>`<tr data-q="${esc((w.n+' '+w.by+' '+w.w+' '+w.u).toLowerCase())}"><td class="n">${i+1}</td><td><b>${esc(w.n)}</b>${w.by?`<br><span style="color:var(--soft);font-size:14px">${esc(w.by)}</span>`:''}</td><td><a href="${w.u}" target="_blank" rel="noopener">${esc(w.u.replace(/^https:\/\/(www\.)?/,''))}</a>${w.alt?`<br><a href="${w.alt[1]}" target="_blank" rel="noopener" style="font-weight:500;font-size:14px">${esc(w.alt[0])}</a>`:''}</td><td>${esc(w.w)}</td><td><span class="st ${w.s}">${SL[w.s]}</span></td></tr>`).join('');
+
+document.getElementById('tool').innerHTML=tools.map((t,i)=>`<tr data-q="${esc((t.n+' '+t.g+' '+t.w+' '+(t.x||'')+' '+t.u).toLowerCase())}"><td class="n">${i+1}</td><td><b>${esc(t.n)}</b><br><span style="color:var(--soft);font-size:14px">${esc(t.g)}</span></td><td><a href="${t.u}" target="_blank" rel="noopener">${esc(t.u.replace(/^https:\/\/(www\.)?/,''))}</a></td><td>${esc(t.w)}${t.x?`<br><span style="color:var(--soft);font-size:14px">${esc(t.x)}</span>`:''}</td><td><span class="st ${t.a}">${AL[t.a]}</span></td></tr>`).join('');
+const all=[...new Set([...anim,...des,...gal,...fon].flatMap(x=>x.m))].sort();
+const tagBox=document.getElementById('tags');
+tagBox.innerHTML=`<button class="tag" data-t="" aria-pressed="true">All</button>`+all.map(t=>`<button class="tag" data-t="${esc(t)}" aria-pressed="false">${esc(t)}</button>`).join('');
+let tag='',q='';
+try{tag=localStorage.getItem('cc-tag')||''}catch(e){}
+const apply=()=>{
+ tagBox.querySelectorAll('.tag').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.t===tag)));
+ [['anim','e-anim'],['des','e-des'],['gal','e-gal'],['fon','e-fon']].forEach(([g,e])=>{let n=0;document.querySelectorAll('#'+g+' .card').forEach(c=>{const ok=(!tag||c.dataset.tags.split('|').includes(tag))&&(!q||c.dataset.q.includes(q));c.hidden=!ok;if(ok)n++});document.getElementById(e).style.display=n?'none':'block'});
+ let n=0;document.querySelectorAll('#web tr').forEach(r=>{const ok=!q||r.dataset.q.includes(q);r.hidden=!ok;if(ok)n++});
+ document.getElementById('e-web').style.display=n?'none':'block';
+ let m=0;document.querySelectorAll('#tool tr').forEach(r=>{const ok=!q||r.dataset.q.includes(q);r.hidden=!ok;if(ok)m++});
+ document.getElementById('e-tool').style.display=m?'none':'block';
+};
+tagBox.addEventListener('click',ev=>{const b=ev.target.closest('.tag');if(!b)return;tag=b.dataset.t===tag?'':b.dataset.t;try{localStorage.setItem('cc-tag',tag)}catch(e){}apply()});
+document.getElementById('q').addEventListener('input',ev=>{q=ev.target.value.trim().toLowerCase();apply()});
+apply();
+}
+</script>
+</body>
+</html>
