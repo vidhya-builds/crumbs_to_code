@@ -29,6 +29,16 @@ Running log for the Crumbs to Code intro video, kept from day one (Puli's standi
 - **Timings synced with the PC plan:** portfolio 7–10 s, thesis 10–13 s, ARTHA 13–16 s, outro 16–20 s. Reason: one plan, not two; three equal 3 s slots give each project the same weight.
 - **Sources found on Puli's PC:** HaloDigi dashboard HTML (runs alone on demo data), ARTHA web dashboard (live trading DB, so placeholders), portfolio images only.
 
-### Open questions (waiting on Puli)
+### Dec 11, 2026, evening: Puli's answers → plan v3
 
-What we do in one sentence, tagline, portfolio link or folder, HaloDigi vs HaloBrand, ARTHA web vs Streamlit for "v1", a service tag for each project, contact line, vertical cut yes or no.
+- **Vertical first, 22 s.** Reason: it posts on Instagram, so Reels (1080×1920) leads; landscape is the secondary cut. 2 s added for a "what we do" line.
+- **No contact card; ends on the logo animation settling.** Reason: Puli's call. Instagram is the contact, and there's no studio site yet.
+- **Tagline "Ideas, baked into code."** Picked by Puli from the drafts.
+- **"What we do" scene added** (16–18.4 s): "Websites, dashboards & portfolios / for small businesses and individuals." Reason: Puli's description of the studio; the projects show the work, this line says who it's for.
+- **Thesis = vulnerability detection dashboard**, not HaloDigi. **ARTHA = latest version.** Labels: Curated portfolios / Dashboards / Web apps.
+- **Whole video in the logo palette.** Project screens stay true to themselves but sit in palette-coloured frames and backgrounds.
+- **Sources:** portfolio cloned from GitHub (nuthanpuli02/Puli-s-portfolio-) and confirmed rendering in headless Chromium. Vulnerability repo on GitHub is empty and ARTHA isn't on GitHub, so both are being copied from Puli's PC.
+
+### Open items
+
+Get the vulnerability detection and ARTHA dashboard files from the PC, then build.
