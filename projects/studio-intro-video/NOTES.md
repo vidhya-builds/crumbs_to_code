@@ -69,6 +69,14 @@ Running log for the Crumbs to Code intro video, kept from day one (Puli's standi
 - **Music honesty:** a code-synthesised track is free with no credit, but it won't be as catchy as a produced one. Offered alternatives: add a trending sound in Instagram (business accounts are limited to Meta's Sound Collection), or a royalty-free produced track that I cut to. The edit is built on a tempo grid either way.
 - Both plans use the light logo only, keep text in the Reels safe area, and deliver a landscape version too.
 
+### Dec 15, 2026 (midday): Plan B chosen, with two changes → v6 "Crumb Crew"
+
+- **Puli picked Plan B** and asked for (1) the crumbs to be **agentic-AI bots working together** to build every component, and (2) **"Loser" by Tame Impala, the first 16 s**, as the music (it's trending).
+- **Bots:** pixel crumbs with orange eyes and four roles (plan / design / code / test), linked by dotted lines like an agent graph, passing pixels hand to hand. Reason: it makes "crumbs" into characters, shows how the studio works (agentic AI), and echoes Argus's real three-agent loop. At the end each bot lands on a tail pixel of the light logo and closes its eyes, because the cat is asleep.
+- **The song reshapes the edit:** "Loser" is downtempo psych-funk at about 83 BPM (tempo varies) in F minor, with 16th-note runs. Plan B's 150 BPM bounce becomes a groove edit: floaty motion, cuts on beats, snappy bursts on the 16th runs (ARTHA's candles). 16 s ≈ 22 beats.
+- **Licensing decision:** the song can't go in our files (it's copyrighted, we have no licence, and Instagram would mute it). Deliver the reel cut to the beat **without music** plus a click-track check version; Puli adds "Loser" in Instagram's music picker at 0:00. Business accounts often lack popular songs, so the fix is a creator account. If Puli sends the audio, use it only to map beats. The landscape version gets the original track or no music.
+- On-screen words: MEET THE CRUMBS. / 4 AGENTS. 1 CREW. / PORTFOLIOS / DASHBOARDS / WEB APPS / Crumbs to Code + "Ideas, baked into code." The "who it's for" line moves to the post caption, because 16 s has no time to read it.
+
 ### Open items
 
-Puli picks A or B, and the music route.
+Puli: send the song audio for beat-mapping (or OK 83 BPM), and confirm the account type. Then build v6.
