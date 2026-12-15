@@ -61,6 +61,14 @@ Running log for the Crumbs to Code intro video, kept from day one (Puli's standi
 - **Sound:** lo-fi house at 120 BPM with Rhodes and vinyl crackle, plus kitchen foley in key (paper, clip, dough, oven dial, ding, plate). Still original, so no credit is needed.
 - **24 s** (Brag's maximum is 25), vertical first.
 
+### Dec 15, 2026 (later): under 20 s, plus a second plan → v5 options
+
+- **Puli:** make it under 20 s and give another plan. It's the studio's **first reel and launch introduction**, so it should be really trendy, with catchy, cool music and edits.
+- **Plan A, "The Recipe", at 18 s:** v4 with the hook shortened and the steps tightened to 3 s each, with harder beat-driven edits. Lo-fi house at 120 BPM.
+- **Plan B, "Crumb Drop", at 16 s (recommended):** a pure Reels edit. One crumb acts as the portal for zoom-through match cuts, with word-by-word captions ("ONE CRUMB IS ALL IT TAKES."), the three projects in under 5 s, a four-up split grid, and the light logo landing on the musical drop at 9.6 s. Jersey-club / UK-garage bounce at 150 BPM (beat = 12 frames exactly). It loops seamlessly. Reason: for a launch, the hook, the speed, the drop and the rewatchability matter most, and B is built around them.
+- **Music honesty:** a code-synthesised track is free with no credit, but it won't be as catchy as a produced one. Offered alternatives: add a trending sound in Instagram (business accounts are limited to Meta's Sound Collection), or a royalty-free produced track that I cut to. The edit is built on a tempo grid either way.
+- Both plans use the light logo only, keep text in the Reels safe area, and deliver a landscape version too.
+
 ### Open items
 
-Puli to approve v4 (concept, fonts, length) before building.
+Puli picks A or B, and the music route.
