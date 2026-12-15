@@ -1,0 +1,11 @@
+brag-output/*.mp4
+brag-output/work/frames/
+brag-output/work/portfolio/
+brag-output/work/artha/package/
+brag-output/work/artha/*.tgz
+brag-output/work/audio/*.wav
+brag-output/work/artha/orig.html
+brag-output/work/artha/index.html
+brag-output/work/artha/lwc.js
+brag-output/work/artha/*.woff2
+brag-output/work/artha/jb.css
