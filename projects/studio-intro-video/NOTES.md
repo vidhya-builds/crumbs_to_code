@@ -77,6 +77,15 @@ Running log for the Crumbs to Code intro video, kept from day one (Puli's standi
 - **Licensing decision:** the song can't go in our files (it's copyrighted, we have no licence, and Instagram would mute it). Deliver the reel cut to the beat **without music** plus a click-track check version; Puli adds "Loser" in Instagram's music picker at 0:00. Business accounts often lack popular songs, so the fix is a creator account. If Puli sends the audio, use it only to map beats. The landscape version gets the original track or no music.
 - On-screen words: MEET THE CRUMBS. / 4 AGENTS. 1 CREW. / PORTFOLIOS / DASHBOARDS / WEB APPS / Crumbs to Code + "Ideas, baked into code." The "who it's for" line moves to the post caption, because 16 s has no time to read it.
 
+### Dec 15, 2026 (afternoon): v6 "Crumb Crew" built
+
+- **Audio:** Puli sent an instrumental of "Loser" and confirmed a **creator account**. Beat map of the first 16 s: 82.95 BPM, first hit at 0.85 s, phrases every 4 beats (0.85, 3.74, 6.68, 9.58, 12.46), 16th-note pickup runs at about 1.96, 4.84, 7.76, 10.99 and 13.51, the full band entering at about 11.0 s, and a gap at 15.75 s (the natural end). **Every action is placed on these exact times**: eyes open on the first hit, looking around on run 1, the bots popping on beats with dotted links on run 2, phone blocks on run 3, Argus cards on beats with the donut spin, ARTHA candles on the 16ths of run 4 (when the band enters), the swarm into the logo on beat 18, sparkles on run 5, the wordmark on 13.9 and the tagline on 14.6.
+- **Bots:** cocoa pixel squares with orange eyes, a role tab and a Space Mono tag (plan lavender, design latte, code latte-tab, test orange). At the end, 36 tail bots land on the light logo's tail pixels and close their eyes, then dissolve into the real image.
+- **Fixes after the stills check:** the ARTHA equity card lifted too far and covered the caption, so it was reduced. The phone's hero now holds longer before scrolling. The wordmark was shrunk from 118 to 100 px to keep it out of the Reels button column.
+- **Deliverables** (project files, `studio-intro-video/crumb-crew/`): `reel-for-instagram.mp4` (silent; add "Loser" in Instagram), `click-check.mp4` (clicks on the beats, for checking sync), `preview-with-song-PRIVATE.mp4` (for Puli's eyes only, **not for posting**, because the song isn't licensed outside Instagram's picker), `logo-sting-light.mp4` (4 s square, silent), `poster.jpg`, `share-copy.txt`. 16.0 s, 480 frames each.
+- **Posting note:** Instagram's "Loser" is the vocal version. The song's first hit is at 0.85 s of the clip, so choose the start in the picker so that hit lands as the bot opens its eyes.
+- The landscape cut was skipped for this version, because the reel is Instagram-only.
+
 ### Open items
 
-Puli: send the song audio for beat-mapping (or OK 83 BPM), and confirm the account type. Then build v6.
+Puli's review of the Crumb Crew reel.
