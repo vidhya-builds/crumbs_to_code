@@ -49,6 +49,18 @@ Running log for the Crumbs to Code intro video, kept from day one (Puli's standi
 - **Deliverables:** `brag-vertical.mp4` (1080×1920, the main Reels cut), `brag-landscape.mp4` (1920×1080), `logo-sting.mp4` (1080×1080, 4 s), `brag.jpg` poster (also frame 0 of each video), `share-copy.txt`. The videos are in the project files, not in git.
 - **Checks:** each cut has 660 frames and runs 22.0 s. The vertical cut was checked against the Reels safe zones (text between y 250 and 1536, nothing in the right 140 px of the lower half).
 
+### Dec 15, 2026: Puli's feedback → concept v4, "The Recipe"
+
+- **Feedback:** v3 "looks pretty generic". Puli wants a redesigned concept that draws on as many of the studio's skills, assets and inspo sites as possible (MotionSites named), and **uses the light logo, not the dark one**.
+- **New concept: a recipe card.** Gather the crumbs → knead the design → bake the code → serve warm → the cat asleep on cream. Reason: it takes the tagline "Ideas, baked into code" literally, so the structure, props and sound belong only to this studio. Each step gets its own look from the board, which turns "use as many references as possible" into something with a reason, not a collage.
+- **Light world:** cream paper, cocoa ink, latte dough, lavender, and orange only for sparkles. All sampled from the light logo (lavender `#7B77B5`, latte `#EDCDA6`/`#D8B59C`, mocha `#592D22`).
+- **Four board fonts, one job each:** Robson for step titles, Agiven Vintage italic for recipe lines and the tagline, RL-Aqva for the wordmark, Duckie for the inflated "DESIGN". Free stand-ins until Puli supplies the real files.
+- **Board references mapped to scenes** (full table in [brag-plan-v4.md](brag-plan-v4.md)). These include era.world (paper), Premotio (warp), Agrumea (warm craft, slow hero), Details.so (detail lenses), the parallax refs, cyanotype, inflatable type, op art, gouache, cartoon modern, grainy silhouette, and the molten / reeded-glass inspo. Tools: Anime.js / Motion springs, Lenis, ShaderGradient, ThreeUI / Aceternity, Bklit.
+- **Limits, stated honestly:** MotionSites designs are paywalled (only its categories were used), 100yearswithoutmonet.com didn't load, X posts need sign-in, and Unicorn Studio is non-commercial on the free plan. **The inspo photos are not put in the video** because we don't own them; their looks are recreated in code.
+- **Skills planned:** Brag (build), Anatomy (step 3 isometric oven showing Argus's three agents), Impeccable on the PC (critique stills), frontend-design (layout direction). Taste stays on hold.
+- **Sound:** lo-fi house at 120 BPM with Rhodes and vinyl crackle, plus kitchen foley in key (paper, clip, dough, oven dial, ding, plate). Still original, so no credit is needed.
+- **24 s** (Brag's maximum is 25), vertical first.
+
 ### Open items
 
-Puli's review of the cuts.
+Puli to approve v4 (concept, fonts, length) before building.
